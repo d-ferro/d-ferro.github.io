@@ -28,7 +28,7 @@ Behavioral and neural effects of perceived wealth and sensory task difficulty.<b
 <table style="border:none !important; margin-top:0 !important; margin-bottom:0 !important">
 
   <tr style="border:none !important;">
- <td style="border:none !important; text-align:right !important; width:20% !important; padding-right:3% !important;vertical-align:top !important"><h3 style="margin-top:0 !important">INCTN 2026</h3></td>
+ <td style="border:none !important; text-align:right !important; width:20% !important; padding-right:3% !important;vertical-align:top !important"><h3 style="margin-top:0 !important">IMIM 2026</h3></td>
  <td style="border:none !important;"><b>D. Ferro</b>, C. Vivar, A. Levi, A. Huk, K. Wimmer, “Dynamic interactions between sensory and decision-making circuits
 shape temporal evidence weighting”, Hospital de Mar Research Insitute (<a href="https://inctn.it/" target="_blank">IMIM</a>), Christmas Meeting, Dec. 2026 (Barcelona, ES 🇪🇸). <a style="color:#444" href="https://d-ferro.github.io/files/Christmas_Meeting_Programme_2026.pdf" type="application/pdf" target="_blank">[programme]</a> [talk]
  </td>
