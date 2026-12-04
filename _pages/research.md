@@ -432,7 +432,7 @@ My contribution consisted in a model of gaze centred activation of value encodin
  <tr style="border:none !important;">
  <td style="border:none !important; text-align:right !important; width:20% !important; padding-right:3% !important;vertical-align:top !important"><h3 style="margin-top:0 !important">Prof. A. Thiele<br/>2017 - 2021</h3></td>
  <td style="border:none !important;"> Analysis of neural data recorded during attention-demanding visual tasks in the lab of <a href="https://www.staff.ncl.ac.uk/alex.thiele/" target="_blank">Prof. A. Thiele</a> at the University of Newcastle, Newcastle, UK 🇬🇧. 
-(<a href="https://www.pnas.org/doi/abs/10.1073/pnas.2022097118" target="_blank">Ferro et al., PNAS 2021</a>).
+(<a href="https://dx.doi.org/10.15168/11572_246290" target="_blank">Ferro et al., IRIS 2019</a>, <a href="https://www.pnas.org/doi/abs/10.1073/pnas.2022097118" target="_blank">Ferro et al., PNAS 2021</a>).
  </td>
 </tr> 
 
