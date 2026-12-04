@@ -392,7 +392,7 @@ shape temporal evidence weighting”, Hospital de Mar Research Insitute (<a href
 
  <tr style="border:none !important;">
  <td style="border:none !important; text-align:right !important; width:20% !important; padding-right:3% !important;vertical-align:top !important"><h3 style="margin-top:0 !important">Prof. A. Huk<br/>2025 - ongoing</h3></td>
- <td style="border:none !important;"> Dynamical models of sensory-decision information integration. Neural data recorded during decision-making tasks by the collaborators in the lab of <a href="https://stemcell.ucla.edu/member-directory/alex-huk-phd" target="_blank">Prof. A. Huk</a> at the University of California, Los Angeles (UCLA), CA, USA 🇺🇸 (<a href="https://doi.org/10.64898/2026.10.09.757813" target="_blank">bioRxiv 2026</a>).
+ <td style="border:none !important;"> Dynamical models of sensory-decision information integration. Neural data recorded during decision-making tasks by collaborators in the lab of <a href="https://stemcell.ucla.edu/member-directory/alex-huk-phd" target="_blank">Prof. A. Huk</a> at the University of California, Los Angeles (UCLA), CA, USA 🇺🇸 (<a href="https://doi.org/10.64898/2026.10.09.757813" target="_blank">bioRxiv 2026</a>).
  </td>
 </tr>
 
