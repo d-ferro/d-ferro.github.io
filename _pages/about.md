@@ -1524,7 +1524,7 @@ Beyond research, I actively contribute to scientific communities through mentori
 
 
 <blockquote class="twitter-tweet"><p style="font-size:.75em; text-align:justify" lang="en" dir="ltr">This Friday, Dec 18, <a href="https://bsky.app/profile/did:plc:iepppwzpngyfhrmr4slcursv" target="_blank">@prbb.org</a> is hosting its Christmas Meeting! Free and open to everyone! I will present my current research:
-🧠 How can dynamical models of sensory integration and decision formation explain flexible temporal weighting of sensory evidence? Come say hi at <a href="https://bsky.app/profile/did:plc:c63s6whflshygtzyronulleq" target="_blank">@researchmar.bsky.social!<br/>&mdash; Demetrio Ferro, December 17, 2026</p></blockquote>
+🧠 How can dynamical models of sensory integration and decision formation explain flexible temporal weighting of sensory evidence? Come say hi at <a href="https://bsky.app/profile/did:plc:c63s6whflshygtzyronulleq" target="_blank">@researchmar.bsky.social</a>!<br/>&mdash; Demetrio Ferro, December 17, 2026</p></blockquote>
 
 <blockquote class="twitter-tweet"><p style="font-size:.75em; text-align:justify" lang="en" dir="ltr">I will be giving a talk at the <a href="https://inctn.it" target="_blank">Italian Network for Computational and Theoretical Neuroscience (INCTN)</a> annual meeting in Trieste, 🇮🇹, where I will present my recent work on computational modelling of temporal evidence weighting 🧠📐 in perceptual decision-making. Looking forward to seeing neuroscience colleagues there!<br/>&mdash; Demetrio Ferro, September 23, 2026</p></blockquote>
 
